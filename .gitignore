@@ -1,0 +1,13 @@
+# Ignore real dataset
+DATA/images/
+DATA/masks/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.h5
